@@ -50,6 +50,7 @@ Human-in-the-loop is the discipline of improving a model's behavior by combining
 - [AlpacaEval](https://github.com/tatsu-lab/alpaca_eval) — Automatic LLM evaluation benchmark using a strong judge model.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) — Configurable prompt and model evaluation CLI for regression testing.
 - [Weave](https://github.com/wandb/weave) — Weights and Biases' LLM observability and evaluation tooling.
+- [Inter-Annotator Agreement Calculator](https://groundsetdata.com/tools/inter-annotator-agreement-calculator) — Free browser-based calculator for Cohen's kappa, Fleiss' kappa, and Krippendorff's alpha on CSV or pasted annotation tables, with no sign-up required.
 
 ## Labeling and annotation platforms
 
